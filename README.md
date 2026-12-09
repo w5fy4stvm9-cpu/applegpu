@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the original work by **Dougall Johnson** (GitHub: [dougallj](https://github.com/dougallj)), from [dougallj/applegpu](https://github.com/dougallj/applegpu). All credit goes to him. This copy is being developed further by Hamedo Dev (حميدو ديف). The original BSD-3-Clause license is kept unchanged.
+
 # Apple GPU
 
 This is a project working on reverse engineering the Apple G13 GPU architecture (as used by the M1), and hacking together documentation, a disassembler, an emulator and an assembler along the way. This is a somewhat messy work in progress, but it reflects the best of my understanding.
