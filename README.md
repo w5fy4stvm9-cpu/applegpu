@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [dougallj](https://github.com/dougallj) project's [applegpu](https://github.com/dougallj/applegpu). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original BSD-3-Clause license is kept unchanged.
+
 > **Credit:** This is a copy of the original work by **Dougall Johnson** (GitHub: [dougallj](https://github.com/dougallj)), from [dougallj/applegpu](https://github.com/dougallj/applegpu). All credit goes to him. This copy is being developed further by Hamedo Dev (حميدو ديف). The original BSD-3-Clause license is kept unchanged.
 
 # Apple GPU
